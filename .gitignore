@@ -1,0 +1,11 @@
+# Virtual Environment
+.venv/
+
+# Vector Store Database (CRITICAL - DO NOT COMMIT THIS)
+chroma_db_persistent/ 
+
+# IDE/System files
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store

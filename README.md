@@ -2,7 +2,7 @@
 
 This is an interactive web application that allows you to "chat" with any PDF document. It uses a Retrieval-Augmented Generation (RAG) architecture to find the most relevant sections of the PDF to answer your questions.
 
-**Live App Demo:** `[Add your Streamlit.app URL here once deployed]`
+**Live App Demo:** `[We can add Streamlit.app URL here once deployed]`
 
 ## 1. Business Problem
 Professionals (like lawyers, researchers, and students) often need to find specific information in large, dense documents (e.g., 10-K reports, academic papers, legal contracts). Reading the entire document is inefficient. This tool allows them to find answers instantly by asking plain-English questions.

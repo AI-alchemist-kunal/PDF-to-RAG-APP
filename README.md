@@ -16,7 +16,7 @@ Professionals (like lawyers, researchers, and students) often need to find speci
 
 ## 3. How to Run Locally
 1.  Clone the main repository (`Data Science Projects`).
-2.  Navigate to the `project_3_rag_app` folder: `cd project_3_rag_app`
+2.  Navigate to the `project_name` folder: `cd project_name`
 3.  Create and activate a virtual environment:
     ```bash
     python3 -m venv .venv

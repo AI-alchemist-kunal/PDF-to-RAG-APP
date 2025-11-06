@@ -13,7 +13,7 @@ MODEL_NAME = "all-MiniLM-L6-v2"
 DB_DIR = "chroma_db_persistent" # Use a distinct name for persistence
 
 # --- Helper Functions ---
-@st.cache_resource # Caching the model is crucial for performance
+@st.cache_resource 
 def load_embeddings():
     """Load the HuggingFace embeddings model."""
     try:
